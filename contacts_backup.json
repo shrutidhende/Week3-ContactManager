@@ -1,0 +1,20 @@
+{
+    "Sahil Dhende": {
+        "phone": "6787678909",
+        "email": "sahil@gmail.com",
+        "address": "Chembur, Mumbai",
+        "group": "Friends"
+    },
+    "Riya": {
+        "phone": "8789876797",
+        "email": "riya@gmail.com",
+        "address": "Govandi",
+        "group": "Family"
+    },
+    "Shruti": {
+        "phone": "8899776688",
+        "email": "shruti@gmail.com",
+        "address": "Chembur",
+        "group": "Work"
+    }
+}
